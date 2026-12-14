@@ -1,2 +1,2 @@
 # loops2
-this is my 2th code.
+this is my 2nd code.
